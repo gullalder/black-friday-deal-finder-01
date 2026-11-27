@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101211"><meta name="description" content="A focused Black Friday shopping shortlist. Filter deals, compare savings, and plan your basket.">
+<title>Pricecut — Buy less. Save better.</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#finder">Skip to deals</a>
+<header class="masthead"><a class="brand" href="./" aria-label="Pricecut home"><span class="brandmark">↘</span>pricecut<span class="brand-dot">.</span></a><nav aria-label="Main navigation"><a href="#finder">Explore deals</a><a href="#methodology">Our approach</a><button id="basket-open" class="basket-nav">Saved basket <span id="basket-count">0</span></button></nav></header>
+<main>
+<section class="intro" aria-labelledby="headline"><div><div class="eyebrow"><span class="live-dot"></span> THE BLACK FRIDAY EDIT · NOV 27, 2026</div><h1 id="headline">Big savings.<br><span>Small shortlist.</span></h1><p>Skip the noise. Find your next good buy, compare the savings,<br class="desktop-break"> and keep your Black Friday budget in check.</p><a class="explore" href="#finder">Find your deal <span>↗</span></a></div><div class="hero-art" aria-hidden="true"><span class="art-label">LESS SCROLLING. MORE SAVING.</span><div class="ticket"><span>BLACK<br>FRIDAY</span><strong>↓</strong><div>THE GOOD-BUY GUIDE <i>2026</i></div></div><span class="art-bottom">A LITTLE DISCERNMENT GOES A LONG WAY.</span></div></section>
+<section class="top-section" aria-labelledby="top-title"><div class="section-heading"><h2 id="top-title">The biggest cuts<span> / Top 3 by discount</span></h2><span class="quiet">Your budget deserves a better deal.</span></div><div id="top-deals" class="top-deals"></div></section>
+<section id="finder" class="finder" aria-labelledby="finder-title"><div class="finder-heading"><div><div class="eyebrow">THE SHORTLIST</div><h2 id="finder-title">Good deals. Your rules.</h2></div><span id="catalog-count" class="catalog-count"></span></div>
+<div id="data-notice" class="data-notice"></div>
+<div class="search-row"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search products, brands, or retailers…" aria-label="Search deals"><kbd>/</kbd></label><label class="sort-label">Sort by <select id="sort"><option value="discount">Biggest discount</option><option value="saving">Most money saved</option><option value="price">Price: low to high</option><option value="price-desc">Price: high to low</option></select></label></div>
+<div id="categories" class="categories" role="group" aria-label="Filter by category"></div>
+<div class="filter-row"><label>Retailer <select id="retailer"><option value="all">All retailers</option></select></label><label class="budget-label">Max price <span class="money-input">$ <input id="ceiling" type="number" min="0" step="10" value="3000" aria-label="Maximum deal price"></span></label><label>Min. discount <select id="minimum"><option value="0">Any discount</option><option value="20">20% or more</option><option value="40">40% or more</option><option value="50">50% or more</option></select></label><label class="toggle"><input id="lows" type="checkbox"><span></span>Only historical lows</label><button id="reset" class="text-button">Reset filters ↺</button></div>
+<div class="results-heading"><span id="result-count" role="status" aria-live="polite"></span><label class="saved-only"><input id="saved-only" type="checkbox"> Show saved only</label></div>
+<div id="deals" class="deal-grid"></div><div id="empty" class="empty" hidden><span>⌕</span><h3>No deals in this corner.</h3><p>Try a broader search or a higher budget.</p><button id="empty-reset">Clear all filters</button></div>
+</section>
+<section id="methodology" class="methodology"><div><div class="eyebrow">A LITTLE CONTEXT</div><h2>A discount is only<br>half the story.</h2></div><div><h3>Shop with your eyes open.</h3><p id="method-copy"></p><p>Percent off = (list price − deal price) ÷ list price, rounded to the nearest whole percent. Savings and basket totals use exact cents. List prices are reference prices, not a promise of what a product usually sells for.</p><p>For this curated catalog, historical low is an illustrative low-price scenario, not a verified record. Strong and decent describe the size of the estimated cut against the reference price. None of these labels establishes a live deal. Tax, shipping, memberships, regional availability, and stock may change the final cost. Always confirm the live price at the retailer.</p><p>Save a shortlist, not a checkout: your basket stays on this device. No account. No tracking. No affiliate links.</p></div></section>
+</main>
+<footer><a class="brand" href="./">↘ pricecut.</a><span>BUY LESS. SAVE BETTER.</span><span>Black Friday 2026 · An independent shopping tool</span></footer>
+<dialog id="basket" aria-labelledby="basket-title"><div class="basket-head"><div><div class="eyebrow">YOUR SHOPPING PLAN</div><h2 id="basket-title">The saved basket<span>.</span></h2></div><button id="basket-close" class="icon-button" aria-label="Close saved basket">✕</button></div><p class="basket-explanation">A little planning. A lot less impulse buying.</p><div id="basket-items"></div><div id="basket-totals"></div><div class="basket-bottom"><button id="basket-clear" class="text-button">Clear basket</button><button id="copy-list">Copy shopping list ↗</button></div><p class="basket-footnote">Estimates before tax & shipping. Confirm all prices before buying.</p><p id="copy-status" role="status"></p></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>
